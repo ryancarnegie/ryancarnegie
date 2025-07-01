@@ -2,13 +2,16 @@
 
 My name is Ryan and I'm a BCIT Computer Systems Technology student from Vancouver. I can be contacted via LinkedIn.
 
-🔭 I’m currently working on my personal portfolio website!
 
-🔭 I’m currently working on a React and Typescript application with sign-up, login, user item display, buy/refund orders, and signout capabilities. 
+🔭 I'm currently working on learning PHP for the first time. 
 
-🔭 I'm currently redeveloping my portfolio site in JavaScript and TypeScript. 
+🔭 I'm  working on a personal portfolio website which can be seen here:
 
-🔭 I'm now working on obtaining a deeper understanding of algorithms and data structures by solving Leetcode questions!
+https://ryancarnegie1.web.app/
+
+🔭 I’m working on a React and Typescript application with sign-up, login, user item display, buy/refund orders, and signout capabilities. 
+
+🔭 I'm also working on obtaining a deeper understanding of algorithms and data structures by solving Leetcode questions.
 
 🌱 I’m learning a lot! 👯 I’m looking to collaborate on projects! 💬 Ask me about my projects!
 
