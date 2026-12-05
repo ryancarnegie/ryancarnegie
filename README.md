@@ -15,5 +15,5 @@ I build real-time data tools, desktop audio software and web apps, and I'm looki
 
 
 
-📫 [LinkedIn](https://www.linkedin.com/in/ryancarnegie) · ryan.carnegie@gmail.com
+📫 [LinkedIn](https://www.linkedin.com/in/ryancarnegie) ·
 
