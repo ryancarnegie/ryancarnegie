@@ -13,7 +13,7 @@ I build real-time data tools, desktop audio software and web apps, and I'm looki
 - **[LeetCode solutions](https://github.com/ryancarnegie/leetcode-solutions)**: Data structures and algorithms practice in Python, with notes on each approach.
 - - **Ultima IX Rebuild (Unity/C#)**: Rebuilt Ultima IX: Ascension in Unity, loading the original game data from a legitimate copy. Source not public because the game's assets are copyrighted. [▶ Watch the demo](https://www.youtube.com/watch?v=d0LVHsy27n4)
 
-[![Demo video](https://img.youtube.com/vi/d0LVHsy27n4/maxresdefault.jpg)](https://www.youtube.com/watch?v=d0LVHsy27n4)
+[![Demo video](https://www.youtube.com/watch?v=d0LVHsy27n4)
 
 📫 [LinkedIn](https://www.linkedin.com/in/ryancarnegie) · ryan.carnegie@gmail.com
 
