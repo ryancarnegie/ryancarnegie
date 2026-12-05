@@ -13,6 +13,9 @@ I build real-time data tools, desktop audio software and games, and I'm looking 
 
 ### Featured projects
 
+**[Personal Website](https://ryancarnegie1.web.app/)** ([source](https://github.com/ryancarnegie/Personal-Website-v2)): Portfolio site designed and built from scratch, showcasing my projects, experience and resume. Deployed on Firebase Hosting.
+`HTML` `CSS` `JavaScript` `Firebase`
+
 **[GammaScope](https://github.com/ryancarnegie/GammaScope)**: Live options-trading scanner scoring ~20 signals every 5s, with per-strike gamma exposure and Level 2 order-book data.
 `Python` `Dash` `Questrade API`
 
