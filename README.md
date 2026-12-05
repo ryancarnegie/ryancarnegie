@@ -1,18 +1,30 @@
 ## Hi, I'm Ryan Carnegie
-Computer Systems Technology student at **BCIT** (Vancouver, BC), graduating 2027.
-I build real-time data tools, desktop audio software and web apps, and I'm looking for software developer roles.
+
+Computer Systems Technology student at **BCIT** in Vancouver, BC (graduating 2027).
+I build real-time data tools, desktop audio software and games, and I'm looking for software developer roles.
 
 **Languages:** Go · Python · TypeScript · JavaScript · C# · SQL
+
 **Frameworks & tools:** React · Dash · Unity · Docker · Firebase · Git · Linux
 
+---
+
 ### Featured projects
-- **[GammaScope](https://github.com/ryancarnegie/GammaScope)**: Live options-trading scanner in Python/Dash. It scores a stock watchlist on ~20 signals every 5 seconds, computes per-strike dealer gamma exposure across 4 option expiries, and uses Level 2 order-book data through the Questrade API, with a polling scheduler that keeps inside API rate limits.
-- **[Strata](https://github.com/ryancarnegie/Strata)**: Synthesizer built in C++ with JUCE and CMake. It ships as a standalone Windows app and a VST3 plugin for DAWs like FL Studio, and generates every sound through real-time synthesis.
-- **[KingdomNL](https://github.com/ryancarnegie/KingdomNL)**: 2D side-scroller prototype in Unity/C# with parallax layers, sprite animation and a custom URP water-reflection shader.
-- **[LeetCode solutions](https://github.com/ryancarnegie/leetcode-solutions)**: Data structures and algorithms practice in Python, with notes on each approach.
-- **Ultima IX Rebuild (Unity/C#)**: Rebuilt Ultima IX: Ascension in Unity, loading the original game data from a legitimate copy. Source not public because the game's assets are copyrighted. [▶ Watch the video](https://www.youtube.com/watch?v=d0LVHsy27n4)
 
-- **[Personal website](https://ryancarnegie1.web.app/)**: Portfolio and resume, deployed on Firebase Hosting.
+**[GammaScope](https://github.com/ryancarnegie/GammaScope)**: Live options-trading scanner scoring ~20 signals every 5s, with per-strike gamma exposure and Level 2 order-book data.
+`Python` `Dash` `Questrade API`
 
-📫 [LinkedIn](https://www.linkedin.com/in/ryancarnegie)
+**Ultima IX Rebuild**: Ultima IX: Ascension rebuilt in Unity, loading the original game data. Source is private because of copyrighted assets. [▶ Watch the demo](https://www.youtube.com/watch?v=d0LVHsy27n4)
+`Unity` `C#`
 
+**[Strata](https://github.com/ryancarnegie/Strata)**: Real-time synthesizer shipped as a standalone Windows app and a VST3 plugin.
+`C++` `JUCE` `CMake`
+
+**[KingdomNL](https://github.com/ryancarnegie/KingdomNL)**: 2D side-scroller prototype with parallax, sprite animation and a custom water-reflection shader.
+`Unity` `C#` `URP`
+
+**[Personal website](https://ryancarnegie1.web.app/)**: Portfolio and resume. · **[LeetCode solutions](https://github.com/ryancarnegie/leetcode-solutions)**: DSA practice with written approaches.
+
+---
+
+📫 [LinkedIn](https://www.linkedin.com/in/ryancarnegie) · ryan.carnegie@gmail.com
