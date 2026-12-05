@@ -1,5 +1,7 @@
 ## Hi, I'm Ryan Carnegie
 
+🌐 **[ryancarnegie1.web.app](https://ryancarnegie1.web.app/)** · [LinkedIn](https://www.linkedin.com/in/ryancarnegie) · ryan.carnegie@gmail.com
+
 Computer Systems Technology student at **BCIT** in Vancouver, BC (graduating 2027).
 I build real-time data tools, desktop audio software and games, and I'm looking for software developer roles.
 
@@ -23,8 +25,5 @@ I build real-time data tools, desktop audio software and games, and I'm looking 
 **[KingdomNL](https://github.com/ryancarnegie/KingdomNL)**: 2D side-scroller prototype with parallax, sprite animation and a custom water-reflection shader.
 `Unity` `C#` `URP`
 
-**[Personal website](https://ryancarnegie1.web.app/)**: Portfolio and resume. · **[LeetCode solutions](https://github.com/ryancarnegie/leetcode-solutions)**: DSA practice with written approaches.
-
----
-
-📫 [LinkedIn](https://www.linkedin.com/in/ryancarnegie) · ryan.carnegie@gmail.com
+**[LeetCode solutions](https://github.com/ryancarnegie/leetcode-solutions)**: DSA practice with written approaches.
+`Python`
